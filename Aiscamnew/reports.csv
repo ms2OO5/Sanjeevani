@@ -1,0 +1,11 @@
+number,message,is_call,is_spam,timestamp,user_id
+9.19E+11,Win cash now!,FALSE,TRUE,8/1/2025 12:00,user_001
+9.19E+11,Free recharge for you!,FALSE,TRUE,8/1/2025 13:00,user_002
+9.19E+11,Missed call from unknown,TRUE,TRUE,8/1/2025 14:00,user_003
+9.20E+11,"Hey, are we still meeting?",FALSE,FALSE,8/1/2025 14:30,user_004
+9.18E+11,Call me now,TRUE,FALSE,8/2/2025 10:00,user_005
+9.19E+11,Claim your reward today!,FALSE,TRUE,8/2/2025 12:00,user_006
+9.19E+11,Urgent: verify your account,FALSE,TRUE,8/3/2025 9:00,user_007
+9.18E+11,You�ve won a new iPhone!,FALSE,TRUE,8/3/2025 10:00,user_008
+9.19E+11,Congratulations! You've won,FALSE,TRUE,8/3/2025 12:00,user_009
+9.19E+11,Final warning,FALSE,TRUE,8/3/2025 15:00,user_010

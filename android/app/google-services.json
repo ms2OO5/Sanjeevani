@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "368464975609",
+    "project_id": "sanjevani07",
+    "storage_bucket": "sanjevani07.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:368464975609:android:a4c748298e04b351e7f428",
+        "android_client_info": {
+          "package_name": "com.example.untitled3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkvHAYMppRfDj29ShxMw5dJ9sRL5AeMqQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
